@@ -153,7 +153,7 @@ Two linked analysis systems share the same engineering data, geometry and model:
 
 ## 📁 Repository structure
 ```
-SolidWorks-Ansys-Simulation/
+Aircraft-Wing-Flutter-FEM-ANSYS/
 ├── Problem Staemtemet.pdf                       # Task definition
 ├── Report_Modeling & Simulation of ... .pdf     # Full written report (9 pages)
 ├── PPT_Modeling & Simulation of ... .pdf        # Presentation slides (19 pages)
@@ -167,7 +167,7 @@ SolidWorks-Ansys-Simulation/
 1. Install **ANSYS Workbench** (the project was created with ANSYS 2022 R2 Student).
 2. Clone the repository:
    ```bash
-   git clone https://github.com/githubanooprode/SolidWorks-Ansys-Simulation.git
+   git clone https://github.com/githubanooprode/Aircraft-Wing-Flutter-FEM-ANSYS.git
    ```
 3. Open `Simulation_Wings_Ansys/Ready.wbpj` in Workbench. Keep the `Ready_files` folder next to it.
 4. Double-click **Model** in system A or B to open ANSYS Mechanical and inspect the mesh, boundary conditions and results.
